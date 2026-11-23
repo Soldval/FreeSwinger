@@ -117,8 +117,8 @@ https://github.com/user-attachments/assets/1dbd341d-7c0b-4eda-bf08-3d0aad943ef4
 
 ## 🤝 使用させて頂いた素材提供サイト様
 * マテリアル・操作キャラクター・動作アニメーション
-  * Unity Asset Store 「https://assetstore.unity.com」
-  * Mixamo 「https://www.mixamo.com」
+  * Unity Asset Store 「https://assetstore.unity.com/」
+  * Mixamo 「https://www.mixamo.com/」
 * SE
   * 効果音ラボ 「https://soundeffect-lab.info/」
   * DOVA-SYNDROME 「https://dova-s.jp/」
